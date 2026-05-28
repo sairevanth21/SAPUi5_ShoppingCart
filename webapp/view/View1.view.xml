@@ -1,0 +1,85 @@
+<mvc:View
+    controllerName="antric.info.shoppingcart.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    displayBlock="true">
+
+    <SplitApp id="splitApp" initialMaster="categoryPage">
+
+        <!-- ================= MASTER ================= -->
+        <masterPages>
+
+            <!-- Categories Page -->
+            <Page id="categoryPage" title="Categories">
+                <List
+                    items="{/categories}"
+                    mode="SingleSelectMaster"
+                    itemPress="onCategorySelect">
+
+                    <StandardListItem
+                        title="{categoryName}"
+                        counter="{count}"
+                        type="Active"/>
+                </List>
+            </Page>
+
+            <!-- Products Page -->
+            <Page
+                id="productMasterPage"
+                title="Products"
+                showNavButton="true"
+                navButtonPress="onBackToCategories">
+
+                <List
+                    items="{productsModel>/products}"
+                    mode="SingleSelectMaster"
+                    itemPress="onProductSelect">
+
+                    <StandardListItem
+                        title="{productsModel>productName}"
+                        description="{productsModel>price}"
+                        icon="{productsModel>image}"
+                        info="{productsModel>availability}"
+                        type="Active"/>
+                </List>
+            </Page>
+
+        </masterPages>
+
+        <!-- ================= DETAIL ================= -->
+        <detailPages>
+
+            <!-- Default Page -->
+            <Page title="Welcome">
+                <VBox class="sapUiSmallMargin">
+                    <Title text="Welcome to SmartCart" level="H2"/>
+                    <Text text="Select a product to view details"/>
+                </VBox>
+            </Page>
+
+            <!-- Product Detail Page -->
+            <Page id="productDetailPage" title="Product Details">
+                <VBox class="sapUiContentPadding">
+
+                    <ObjectHeader
+                        title="{detailModel>/productName}"
+                        number="{detailModel>/price}"
+                        numberUnit="{detailModel>/currency}"/>
+
+                    <HBox justifyContent="Center">
+                        <Image
+                            src="{detailModel>/image}"
+                            width="180px"/>
+                    </HBox>
+
+                    <Text
+                        text="Availability: {detailModel>/availability}"
+                        class="sapUiSmallMarginTop"/>
+
+                </VBox>
+            </Page>
+
+        </detailPages>
+
+    </SplitApp>
+</mvc:View>

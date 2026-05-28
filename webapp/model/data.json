@@ -1,0 +1,180 @@
+{
+  "categories": [
+    { "categoryId": "C01", "categoryName": "Accessories", "count": 5 },
+    { "categoryId": "C02", "categoryName": "Computer System Accessories", "count": 4 },
+    { "categoryId": "C03", "categoryName": "Desktop Computers", "count": 4 },
+    { "categoryId": "C04", "categoryName": "Flat Screen TVs", "count": 4 }
+  ],
+  "products": [
+    {
+      "productId": "P01",
+      "productName": "Smartphone Alpha",
+      "categoryId": "C01",
+      "price": 499.00,
+      "currency": "EUR",
+      "availability": "Available",
+      "image": "img/smartphone_alpha.png",
+      "type": "RecentlyViewed"
+    },
+    {
+      "productId": "P02",
+      "productName": "Wireless Headphones",
+      "categoryId": "C01",
+      "price": 149.00,
+      "currency": "EUR",
+      "availability": "Available",
+      "image": "img/wireless_headphones.png",
+      "type": "Promoted"
+    },
+    {
+      "productId": "P03",
+      "productName": "Bluetooth Speaker",
+      "categoryId": "C01",
+      "price": 89.00,
+      "currency": "EUR",
+      "availability": "Available",
+      "image": "img/bluetooth_speaker.png",
+      "type": "Standard"
+    },
+    {
+      "productId": "P04",
+      "productName": "Smart Watch Pro",
+      "categoryId": "C01",
+      "price": 199.00,
+      "currency": "EUR",
+      "availability": "Available",
+      "image": "img/smart_watch.png",
+      "type": "Standard"
+    },
+    {
+      "productId": "P05",
+      "productName": "Power Bank 20000mAh",
+      "categoryId": "C01",
+      "price": 59.00,
+      "currency": "EUR",
+      "availability": "Available",
+      "image": "img/power_bank.png",
+      "type": "Standard"
+    },
+    {
+      "productId": "P06",
+      "productName": "USB-C Docking Station",
+      "categoryId": "C02",
+      "price": 199.00,
+      "currency": "EUR",
+      "availability": "Available",
+      "image": "img/usb_c_dock.png",
+      "type": "Promoted"
+    },
+    {
+      "productId": "P07",
+      "productName": "External Hard Drive 1TB",
+      "categoryId": "C02",
+      "price": 109.00,
+      "currency": "EUR",
+      "availability": "Available",
+      "image": "img/external_hdd.png",
+      "type": "Standard"
+    },
+    {
+      "productId": "P08",
+      "productName": "Webcam HD Pro",
+      "categoryId": "C02",
+      "price": 79.00,
+      "currency": "EUR",
+      "availability": "Available",
+      "image": "img/webcam_hd.png",
+      "type": "Standard"
+    },
+    {
+      "productId": "P09",
+      "productName": "USB Keyboard & Mouse Combo",
+      "categoryId": "C02",
+      "price": 49.00,
+      "currency": "EUR",
+      "availability": "Available",
+      "image": "img/keyboard_mouse_combo.png",
+      "type": "Standard"
+    },
+    {
+      "productId": "P10",
+      "productName": "Desktop Pro X",
+      "categoryId": "C03",
+      "price": 1199.00,
+      "currency": "EUR",
+      "availability": "Available",
+      "image": "img/desktop_pro_x.png",
+      "type": "Promoted"
+    },
+    {
+      "productId": "P11",
+      "productName": "Office Desktop Slim",
+      "categoryId": "C03",
+      "price": 699.00,
+      "currency": "EUR",
+      "availability": "Available",
+      "image": "img/office_desktop.png",
+      "type": "Standard"
+    },
+    {
+      "productId": "P12",
+      "productName": "Gaming Desktop G5",
+      "categoryId": "C03",
+      "price": 1499.00,
+      "currency": "EUR",
+      "availability": "Available",
+      "image": "img/gaming_desktop.png",
+      "type": "Promoted"
+    },
+    {
+      "productId": "P13",
+      "productName": "All-in-One Desktop",
+      "categoryId": "C03",
+      "price": 999.00,
+      "currency": "EUR",
+      "availability": "Available",
+      "image": "img/all_in_one.png",
+      "type": "Standard"
+    },
+    {
+      "productId": "P14",
+      "productName": "Ultra HD TV 55\"",
+      "categoryId": "C04",
+      "price": 899.00,
+      "currency": "EUR",
+      "availability": "Available",
+      "image": "img/uhd_tv_55.png",
+      "type": "Promoted"
+    },
+    {
+      "productId": "P15",
+      "productName": "Smart LED TV 43\"",
+      "categoryId": "C04",
+      "price": 599.00,
+      "currency": "EUR",
+      "availability": "Available",
+      "image": "img/smart_tv_43.png",
+      "type": "Standard"
+    },
+    {
+      "productId": "P16",
+      "productName": "OLED TV 65\"",
+      "categoryId": "C04",
+      "price": 1899.00,
+      "currency": "EUR",
+      "availability": "Available",
+      "image": "img/oled_tv_65.png",
+      "type": "Promoted"
+    },
+    {
+      "productId": "P17",
+      "productName": "Full HD TV 40\"",
+      "categoryId": "C04",
+      "price": 449.00,
+      "currency": "EUR",
+      "availability": "Available",
+      "image": "img/fhd_tv_40.png",
+      "type": "Standard"
+    }
+  ]
+}
